@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Новости университета</title>
+    <link rel="stylesheet" href="/css/styles.css">
+  </head>
+
+  <body>
+    <header>
+      <div class="bar">
+        <button id="role" title="Личный кабинет"></button>
+        <button
+          class="bell"
+          data-page="Уведомления"
+          aria-label="Уведомления"
+        ></button>
+      </div>
+    </header>
+
+    <main data-start="Редакция">
+      <h1 id="heading"></h1>
+      <section id="controls"></section>
+      <section id="content"></section>
+      <p id="status" role="status"></p>
+    </main>
+
+    <nav id="nav" aria-label="Основная навигация"></nav>
+
+    <dialog id="detail">
+      <button id="close">Закрыть ×</button>
+      <article id="article"></article>
+    </dialog>
+
+    <script defer src="/js/ui.js"></script>
+    <script defer src="/js/api.js"></script>
+    <script defer src="/js/layout.js"></script>
+    <script defer src="/js/pages/home.js"></script>
+    <script defer src="/js/pages/feed.js"></script>
+    <script defer src="/js/pages/editor.js"></script>
+    <script defer src="/js/pages/login.js"></script>
+    <script defer src="/js/pages/app.js"></script>
+  </body>
+</html>
